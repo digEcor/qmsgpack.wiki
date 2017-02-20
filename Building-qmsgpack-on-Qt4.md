@@ -18,7 +18,7 @@ Scroll down and find the line which contains (It should be line 22):
 ```cmake
 option (QT4_BUILD "BUild with Qt4")
 ```
-...and add the following line:
+...and add the following code in the line right below it (line 23):
 
 ```cmake
 set(QT4_BUILD ON)
